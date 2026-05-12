@@ -394,8 +394,8 @@ export default function App() {
                             Stay cute, stay happy, and keep shining like the little star you are  🌟
                           </p>
                           <p style={{ marginTop: "14px" }}>
-                            Happy Birthday Chummi🎉💖
-                            Best of Luck for Your results 🍀📚
+                            Happy Birthday Munu🎉💖
+                            
                           </p>
                         </div>
                       </div>
@@ -444,7 +444,7 @@ export default function App() {
                   </div>
                   {showLetter && (
                     <div className="letter-text">
-                      Happy Birthday to the cutest little princess 🎂🎀💖
+                      Happy Birthday to the cutest Girl 🎂🎀💖
                       <br /><br />
                       Today is all about you, your smile, your happiness, and the beautiful joy you bring to everyone around you.
                       You are truly so sweet, adorable, and special in your own lovely way.
